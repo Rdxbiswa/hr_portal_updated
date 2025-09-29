@@ -1,0 +1,169 @@
+/* === Global Page Styling === */
+.settings-page {
+  padding: 28px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+  min-height: 100vh;
+  color: #1f2937;
+}
+
+.settings-page h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1e40af;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* === Card Sections === */
+.profile-section,
+.help-section,
+.scanner-section {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-section:hover,
+.help-section:hover,
+.scanner-section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(2, 6, 23, 0.12);
+}
+
+.profile-section h3,
+.help-section h3,
+.scanner-section h3 {
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: #1d4ed8;
+  border-bottom: 2px solid #e0e7ff;
+  padding-bottom: 6px;
+}
+
+/* === Profile Form === */
+.profile-form label {
+  display: block;
+  margin: 10px 0;
+  font-weight: 500;
+  color: #374151;
+}
+
+.profile-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-top: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.profile-form input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* === Buttons === */
+.profile-actions button,
+.scanner-controls button,
+.scanner-area button {
+  margin-right: 10px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.profile-actions button {
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+}
+
+.profile-actions button:hover {
+  background: linear-gradient(90deg, #1d4ed8, #2563eb);
+  transform: scale(1.05);
+}
+
+.profile-actions button[type="button"] {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.profile-actions button[type="button"]:hover {
+  background: #d1d5db;
+}
+
+.scanner-controls button,
+.scanner-area button {
+  background: linear-gradient(90deg, #059669, #10b981);
+  color: white;
+}
+
+.scanner-controls button:hover,
+.scanner-area button:hover {
+  background: linear-gradient(90deg, #047857, #059669);
+  transform: scale(1.05);
+}
+
+/* === Status Messages === */
+.msg {
+  margin-top: 10px;
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.error {
+  color: #dc2626;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.result {
+  margin-top: 10px;
+  padding: 10px;
+  background: #ecfdf5;
+  border-radius: 8px;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font-weight: 500;
+}
+
+/* === Help Section === */
+.help-card {
+  background: #f0f9ff;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #bae6fd;
+  color: #0c4a6e;
+  font-size: 14px;
+}
+
+.help-card ul {
+  margin: 8px 0;
+  padding-left: 18px;
+}
+
+.help-card li {
+  margin-bottom: 6px;
+}
+
+/* === Scanner Section === */
+.scanner-video {
+  width: 100%;
+  max-width: 360px;
+  border-radius: 10px;
+  border: 2px solid #dbeafe;
+  box-shadow: 0 6px 14px rgba(2, 6, 23, 0.06);
+}
+
+.scanner-area p {
+  margin-bottom: 12px;
+  color: #374151;
+}

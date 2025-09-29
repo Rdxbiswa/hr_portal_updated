@@ -1,0 +1,85 @@
+/* Full-page background */
+.hr-login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1600&q=80")
+    no-repeat center center/cover;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+}
+
+/* Title above the login box */
+.hr-login-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #0a0404f6;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* Login form box (glass effect) */
+.hr-login-container form {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Input fields */
+.hr-login-container input {
+  margin: 10px 0;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.9);
+  color: #000; /* black text */
+  transition: all 0.3s ease;
+}
+
+.hr-login-container input::placeholder {
+  color: #555; /* darker placeholder for contrast */
+}
+
+.hr-login-container input:focus {
+  background: #fff;
+  box-shadow: 0px 0px 6px #3b82f6;
+}
+
+/* Button */
+.hr-login-container button {
+  margin-top: 16px;
+  padding: 14px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hr-login-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 16px rgba(37, 99, 235, 0.6);
+}
+
+/* Message text */
+.hr-login-container p {
+  margin-top: 14px;
+  font-size: 14px;
+  text-align: center;
+  color: #e5e7eb;
+}

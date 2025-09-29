@@ -1,0 +1,118 @@
+
+.pending-container {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.pending-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.pending-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.pending-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pending-item {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.pending-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.pending-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pending-name {
+  font-weight: 600;
+  font-size: 16px;
+  color: #111827;
+}
+
+.pending-email {
+  font-size: 13px;
+  color: #4b5563;
+  margin-top: 2px;
+}
+
+.pending-status {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #d97706; /* amber for pending */
+}
+
+.pending-buttons button {
+  padding: 6px 12px;
+  margin-left: 6px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Action buttons */
+.pending-buttons button:nth-child(1) {
+  background: #059669; /* green */
+  color: white;
+}
+.pending-buttons button:nth-child(1):hover {
+  background: #047857;
+}
+
+.pending-buttons button:nth-child(2) {
+  background: #dc2626; /* red */
+  color: white;
+}
+.pending-buttons button:nth-child(2):hover {
+  background: #b91c1c;
+}
+
+.pending-buttons button:nth-child(3) {
+  background: #2563eb; /* blue */
+  color: white;
+}
+.pending-buttons button:nth-child(3):hover {
+  background: #1e40af;
+}
+
+/* Expanded details section */
+.pending-details {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #374151;
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 6px;
+}
+.pending-details div {
+  margin-bottom: 4px;
+}
+.pending-details strong {
+  color: #111827;
+}

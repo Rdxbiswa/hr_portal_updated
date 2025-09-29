@@ -1,0 +1,33 @@
+.employee-landing {
+  display:flex;
+  min-height:100vh;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.landing-card{
+  background: #fff;
+  padding: 28px;
+  border-radius:12px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.06);
+  text-align:center;
+  width: 360px;
+}
+.company-logo{ width:96px; height:auto; margin-bottom:12px; }
+.submit-btn{
+  display:inline-block;
+  margin-top:16px;
+  padding:12px 18px;
+  background:#2563eb;
+  color:#fff; text-decoration:none; border-radius:8px; font-weight:600;
+}
+
+.landing-actions{ display:flex; gap:12px; align-items:center; justify-content:center; margin-top:12px; }
+.logout-btn{ padding:10px 14px; background:#ef4444; color:#fff; border:none; border-radius:8px; font-weight:600; cursor:pointer; }
+.logout-btn:hover{ background:#dc2626; }
+
+.logout-top-right{ position:absolute; top:18px; right:18px; padding:8px 12px; background:#ef4444; color:#fff; border:none; border-radius:8px; font-weight:600; cursor:pointer; z-index:20 }
+.logout-top-right:hover{ background:#dc2626 }
+
+.employee-landing{ position:relative }

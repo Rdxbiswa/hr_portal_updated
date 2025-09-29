@@ -1,0 +1,1 @@
+Unzip and run backend and frontend. Backend: cd backend && npm install && npm run dev. Frontend: cd frontend && npm install && npm run dev. Backend runs on 4000, frontend on 5173.

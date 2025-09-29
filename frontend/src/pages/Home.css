@@ -1,0 +1,143 @@
+/* === Overall Layout === */
+.hr-home {
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* === Header === */
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a8a; /* deep blue */
+  color: #fff;
+  padding: 14px 28px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-left .welcome {
+  font-size: 1.1rem;
+}
+
+.header-left strong {
+  font-weight: 600;
+  color: #facc15; /* golden highlight */
+}
+
+/* === Profile Area === */
+.profile-area {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.profile-photo {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+}
+
+/* Dropdown */
+.profile-dropdown {
+  display: none;
+  position: absolute;
+  top: 55px;
+  right: 0;
+  background: #ffffff;
+  color: #111827;
+  border-radius: 8px;
+  min-width: 150px;
+  box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  z-index: 100;
+}
+
+.profile-dropdown a {
+  display: block;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  color: #374151;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.profile-dropdown a:hover {
+  background: #f3f4f6;
+}
+
+/* Show dropdown on hover */
+.profile-area:hover .profile-dropdown {
+  display: block;
+}
+
+/* === Main Content === */
+.home-main {
+  flex: 1;
+  padding: 28px;
+}
+
+/* === Stats Cards === */
+.stats {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  flex: 1;
+  min-width: 200px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.stat-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 6px;
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+/* Green variant for Accepted */
+.stat-card.green {
+  border-left: 6px solid #22c55e;
+}
+
+.stat-card.green .stat-value {
+  color: #16a34a;
+}
+
+/* === Error Message === */
+.error {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid #fca5a5;
+  font-size: 0.95rem;
+}
